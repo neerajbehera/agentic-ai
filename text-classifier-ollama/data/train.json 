@@ -1,0 +1,12 @@
+[
+  {
+    "text": "I need help with my account login",
+    "tags": ["account", "login"],
+    "instruction": "Classify this support ticket"
+  },
+  {
+    "text": "Payment failed during checkout process",
+    "tags": ["payment", "error", "checkout"],
+    "instruction": "Categorize this issue"
+  }
+]

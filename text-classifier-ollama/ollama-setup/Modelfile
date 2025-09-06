@@ -1,0 +1,20 @@
+FROM mistral:7b-instruct-v0.2-q4_K_M
+
+# System prompt for classification
+PARAMETER temperature 0.1
+PARAMETER top_p 0.9
+PARAMETER top_k 40
+
+# Template for classification tasks
+TEMPLATE """
+<|system|>
+You are a text classification expert. Analyze the following text and assign relevant tags from available options.
+Return only comma-separated tags, nothing else.
+
+Available tags: {{ .Tags }}<|end|>
+<|user|>
+Text: "{{ .Text }}"
+
+Tags:<|end|>
+<|assistant|>
+"""

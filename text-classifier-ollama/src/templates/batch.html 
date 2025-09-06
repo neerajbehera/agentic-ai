@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Batch Classification - Ollama{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h1><i class="fas fa-batch"></i> Batch Classification</h1>
+    <p class="hero-subtitle">Classify multiple texts at once</p>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h2><i class="fas fa-upload"></i> Upload Texts</h2>
+    </div>
+    <div class="card-body">
+        <div class="form-group">
+            <label for="batchText">Enter texts (one per line):</label>
+            <textarea id="batchText" class="text-input" placeholder="Enter each text on a new line..." rows="8"></textarea>
+        </div>
+        
+        <div class="form-group">
+            <label>Or upload a file:</label>
+            <input type="file" id="fileUpload" accept=".txt,.csv,.json" class="file-input">
+            <small class="form-help">Supported formats: TXT (one per line), CSV, JSON</small>
+        </div>
+
+        <div class="button-group">
+            <button id="batchClassifyBtn" class="btn btn-primary" onclick="classifyBatch()">
+                <i class="fas fa-batch"></i> Classify Batch
+            </button>
+            <button class="btn btn-secondary" onclick="clearBatch()">
+                <i class="fas fa-trash"></i> Clear All
+            </button>
+        </div>
+    </div>
+</div>
+
+<div id="batchResults" class="card hidden">
+    <div class="card-header">
+        <h3><i class="fas fa-results"></i> Batch Results</h3>
+    </div>
+    <div class="card-body">
+        <div id="batchResultsContent"></div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Batch classification functionality would go here
+</script>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Model Management - Ollama{% endblock %}
+
+{% block content %}
+<div class="hero-section">
+    <h1><i class="fas fa-cogs"></i> Model Management</h1>
+    <p class="hero-subtitle">Manage your local Ollama models</p>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h2><i class="fas fa-list"></i> Available Models</h2>
+    </div>
+    <div class="card-body">
+        <div id="modelsList">
+            <div class="loading">Loading models...</div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h2><i class="fas fa-download"></i> Download New Models</h2>
+    </div>
+    <div class="card-body">
+        <div class="form-group">
+            <label for="modelName">Model Name:</label>
+            <input type="text" id="modelName" placeholder="e.g., mistral, llama2, phi3" class="text-input">
+        </div>
+        <button class="btn btn-primary" onclick="downloadModel()">
+            <i class="fas fa-download"></i> Download Model
+        </button>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Model management functionality would go here
+</script>
+{% endblock %}

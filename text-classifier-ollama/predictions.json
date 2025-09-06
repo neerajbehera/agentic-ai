@@ -1,0 +1,208 @@
+[
+  {
+    "text": "my name is neeraj",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate"
+      }
+    ],
+    "timestamp": 1757057558.90572
+  },
+  {
+    "text": "am optimus",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11434/api/generate"
+      }
+    ],
+    "timestamp": 1757065766.152596
+  },
+  {
+    "text": "asas",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757066366.6492438
+  },
+  {
+    "text": "asasdsad",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070098.806008
+  },
+  {
+    "text": "asasdsad",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070160.472686
+  },
+  {
+    "text": "asasdsad",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070162.3076942
+  },
+  {
+    "text": "asasdsad",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070164.3308969
+  },
+  {
+    "text": "adasd",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070725.241514
+  },
+  {
+    "text": "asdadads",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070834.752156
+  },
+  {
+    "text": "optimus prime",
+    "predictions": [
+      {
+        "error": "Prediction failed: 404 Client Error: Not Found for url: http://localhost:11435/api/generate"
+      }
+    ],
+    "timestamp": 1757070856.6893282
+  },
+  {
+    "text": "sample",
+    "predictions": [
+      {
+        "error": "Prediction failed: model 'mistral' not found (status code: 404)"
+      }
+    ],
+    "timestamp": 1757071326.827873
+  },
+  {
+    "text": "optimus",
+    "predictions": [
+      {
+        "error": "Prediction failed: model 'llama2' not found (status code: 404)"
+      }
+    ],
+    "timestamp": 1757071348.8076758
+  },
+  {
+    "text": "optimus prime",
+    "predictions": [
+      {
+        "error": "Prediction failed: model 'mistral' not found (status code: 404)"
+      }
+    ],
+    "timestamp": 1757071684.578196
+  },
+  {
+    "text": "optimus prime",
+    "predictions": [
+      {
+        "error": "Prediction failed: model 'llama2' not found (status code: 404)"
+      }
+    ],
+    "timestamp": 1757071707.124087
+  },
+  {
+    "text": "optimus",
+    "predictions": [
+      {
+        "tag": "login",
+        "confidence": "high",
+        "source": "ollama"
+      },
+      {
+        "tag": "account",
+        "confidence": "high",
+        "source": "ollama"
+      }
+    ],
+    "timestamp": 1757071856.232807
+  },
+  {
+    "text": "optimusprime",
+    "predictions": [
+      {
+        "tag": "login",
+        "confidence": "high",
+        "source": "ollama"
+      },
+      {
+        "tag": "account",
+        "confidence": "high",
+        "source": "ollama"
+      }
+    ],
+    "timestamp": 1757071858.7933052
+  },
+  {
+    "text": "my name is optimus prime",
+    "predictions": [
+      {
+        "tag": "email",
+        "confidence": "high",
+        "source": "ollama"
+      },
+      {
+        "tag": "account",
+        "confidence": "high",
+        "source": "ollama"
+      }
+    ],
+    "timestamp": 1757071882.0688572
+  },
+  {
+    "text": "Payment failed during checkout process",
+    "predictions": [
+      {
+        "tag": "error",
+        "confidence": "high",
+        "source": "ollama"
+      },
+      {
+        "tag": "payment",
+        "confidence": "high",
+        "source": "ollama"
+      }
+    ],
+    "timestamp": 1757072136.356151
+  },
+  {
+    "text": "I need help with my account login",
+    "predictions": [
+      {
+        "tag": "login",
+        "confidence": "high",
+        "source": "ollama"
+      },
+      {
+        "tag": "account",
+        "confidence": "high",
+        "source": "ollama"
+      }
+    ],
+    "timestamp": 1757072352.252061
+  }
+]

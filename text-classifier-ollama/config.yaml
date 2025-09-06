@@ -1,0 +1,15 @@
+ollama:
+  base_url: "http://localhost:11434"
+  default_model: "mistral"
+  timeout: 30
+  max_retries: 3
+
+classification:
+  max_text_length: 1000
+  batch_size: 50
+  available_tags: "data/tags.json"
+
+server:
+  host: "0.0.0.0"
+  port: 5000
+  debug: true
